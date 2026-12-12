@@ -19,4 +19,4 @@ These small examples were prepared with AI assistance and verified in simulation
 - [MONOCHROME](https://github.com/QuasarCrypt/crackme-writeups/tree/main/monochrome-gb): reversing a Game Boy ROM's digit transform.
 - [Coffee Maze](https://github.com/QuasarCrypt/crackme-writeups/tree/main/coffee-maze): independently checking the vault result from a published solution.
 
-The writeups distinguish the analysis performed with Neutron from published results.
+Each writeup explains what was verified and credits published solutions where used.

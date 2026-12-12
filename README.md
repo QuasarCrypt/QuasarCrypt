@@ -9,13 +9,3 @@ I'm self-taught in digital design and reverse engineering. I work with Verilog a
 - [Synchronous FIFO](https://github.com/QuasarCrypt/sync-fifo): ready/valid flow control, tested at depths 1, 3, and 8.
 
 These small examples were prepared with AI assistance and verified in simulation.
-
-## Reverse engineering
-
-[Crackme writeups](https://github.com/QuasarCrypt/crackme-writeups) has the full collection.
-
-- [FalseCalm](https://github.com/QuasarCrypt/crackme-writeups/tree/main/falsecalm): translating an x86 verifier into equations modulo 17.
-- [MONOCHROME](https://github.com/QuasarCrypt/crackme-writeups/tree/main/monochrome-gb): reversing a Game Boy ROM's digit transform.
-- [Coffee Maze](https://github.com/QuasarCrypt/crackme-writeups/tree/main/coffee-maze): independently checking the vault result from a published solution.
-
-Each writeup explains what was verified and credits published solutions where used.

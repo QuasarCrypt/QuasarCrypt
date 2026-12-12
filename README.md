@@ -14,7 +14,6 @@ These small examples were prepared with AI assistance and verified in simulation
 
 [Crackme writeups](https://github.com/QuasarCrypt/crackme-writeups) has the full collection.
 
-- [Kronos Vault v5.0](https://github.com/QuasarCrypt/crackme-writeups/tree/main/kronos-vault-v5): static analysis of a virtualized serial checker.
 - [FalseCalm](https://github.com/QuasarCrypt/crackme-writeups/tree/main/falsecalm): translating an x86 verifier into equations modulo 17.
 - [MONOCHROME](https://github.com/QuasarCrypt/crackme-writeups/tree/main/monochrome-gb): reversing a Game Boy ROM's digit transform.
 - [Coffee Maze](https://github.com/QuasarCrypt/crackme-writeups/tree/main/coffee-maze): independently checking the vault result from a published solution.
